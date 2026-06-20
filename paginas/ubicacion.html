@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Centollo</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <nav>
+        <img src="../imagenes/el centollo banner.png" alt="Banner">
+
+        <ul class="menu">
+            <li><a href="../paginas/index.html">Inicio</a></li>
+            <li><a href="menu.html">Menú</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="reservas.html">Reservas</a></li>
+            <li><a href="integrantes.html">Integrantes</a></li>
+        </ul>
+    </nav>
+<br>
+    <section>
+<div> 
+
+</div>
+<div class="iframe3">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31815.728706534173!2d-74.22528872568357!3d4.600097100000019!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9e45e5e39175%3A0x6e1d5535ab45c4b!2sColegio%20Cedid%20San%20Pablo!5e0!3m2!1ses-419!2sco!4v1781836513992!5m2!1ses-419!2sco" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> </div>
+
+  <style>
+.iframe3 {
+   display: flex;
+    justify-content: center; 
+}
+  </style>
+  <br>
+</section>
+ <footer class="custom-footer">
+      <div class="footer-features">
+        <div class="feature-item">
+          <div class="feature-icon"><img src="../imagenes/1911.png" alt="Desde 1911"></div>
+          <h3>MÁS DE 100 AÑOS</h3>
+          <p>Desde 1911 trabajando con el mejor producto del mar</p>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon"><img src="../imagenes/pescao.png" alt="Pescado fresco"></div>
+          <h3>EL PRODUCTO MÁS FRESCO</h3>
+          <p>Pescados y mariscos directos de la lonja</p>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon"><img src="../imagenes/que.png" alt="Ahumados"></div>
+          <h3>AHUMADOS ARTESANALES</h3>
+          <p>Descubre nuestros procesos de ahumado</p>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon"><img src="../imagenes/latienda.png" alt="Tienda propia"></div>
+          <h3>TIENDA PROPIA</h3>
+          <p>También te servimos en nuestra tienda física</p>
+        </div>
+
+        <div class="feature-item">
+          <div class="feature-icon"><img src="../imagenes/cana.png" alt="Seleccionamos por ti"></div>
+          <h3>SELECCIONAMOS POR TI</h3>
+          <p>Despreocúpate y disfruta del mejor género del mar</p>
+        </div>
+      </div>
+
+      <div class="footer-info-bar">
+        <div class="footer-contact">
+          <p><span class="icon">📍</span> Carrera 1 #93-50 Chicó Alto, Bogotá</p>
+          <p><span class="icon">📞</span> Tel: (57) 316 690 0508</p>
+          <p><span class="icon">✉️</span> servicioalcliente@tramonti.com.co</p>
+        </div>
+
+
+        <div class="footer-socials">
+          <a href="https://facebook.com" class="social-btn">
+            <img src="../imagenes/feis.png" alt="Facebook">
+          </a>
+          <a href="https://x.com" class="social-btn">
+            <img src="../imagenes/x.png" alt="Twitter">
+          </a>
+          <a href="https://wa.me/573166900508" class="social-btn">
+            <img src="../imagenes/wasa.png" alt="WhatsApp">
+          </a>
+          <a href="https://t.me/tuusuario" class="social-btn">
+            <img src="../imagenes/telegram.png" alt="Telegram">
+          </a>
+          <a href="#" class="social-btn">
+            <img src="../imagenes/mas.png" alt="Compartir">
+          </a>
+        </div>
+      </div>
+    </footer>
+
+ <!-- CHATBOT WIDGET -->
+<div id="chat-widget">
+  <div id="chat-header" onclick="toggleChat()">
+    <span>Chat El Centollo 🦀</span>
+    <span id="icon">-</span>
+  </div>
+  <div id="chat-body">
+    <div id="pantalla">
+      <div class="bot">¡Hola! Bienvenido a El Centollo. ¿En qué puedo ayudarte?</div>
+    </div>
+    <div id="controles">
+      <button class="boton" onclick="responder('somos')">¿Quiénes somos?</button>
+      <button class="boton" onclick="responder('vendemos')">¿Qué vendemos?</button>
+      <button class="boton" onclick="responder('reservar')">¿Cómo reservar?</button>
+      <button class="boton" onclick="responder('pagina')">¿Qué hay en la página?</button>
+      <button class="boton" onclick="responder('reseña')">¿Dónde dejo reseña?</button>
+    </div>
+  </div>
+</div>
+
+<script>
+function toggleChat() {
+  const body = document.getElementById('chat-body');
+  const icon = document.getElementById('icon');
+  if (body.style.display === "none") {
+    body.style.display = "block";
+    icon.textContent = "-";
+  } else {
+    body.style.display = "none";
+    icon.textContent = "+";
+  }
+}
+
+function responder(opcion) {
+  const pantalla = document.getElementById('pantalla');
+  let rUsuario = "";
+  let rBot = "";
+
+  if (opcion === 'somos') {
+    rUsuario = "¿Quiénes somos?";
+    rBot = "Somos El Centollo, especialistas en mariscos frescos y ahumados artesanales desde 1911.";
+  } else if (opcion === 'vendemos') {
+    rUsuario = "¿Qué vendemos?";
+    rBot = "Ofrecemos centollo, pescados frescos, mariscos y productos ahumados artesanales.";
+  } else if (opcion === 'reservar') {
+    rUsuario = "¿Cómo reservar?";
+    rBot = "Puedes reservar fácilmente en la sección 'Reservas' de la página.";
+  } else if (opcion === 'pagina') {
+    rUsuario = "¿Qué hay en la página?";
+    rBot = "Aquí encontrarás nuestro menú, contacto, ubicación, reservas y tienda propia.";
+  } else if (opcion === 'reseña') {
+    rUsuario = "¿Dónde dejo reseña?";
+    rBot = "Puedes dejar tu reseña en la sección de 'Contacto' de la página.";
+  }
+
+  pantalla.innerHTML += `<div class="usuario">${rUsuario}</div>`;
+  pantalla.innerHTML += `<div class="bot">${rBot}</div>`;
+  pantalla.scrollTop = pantalla.scrollHeight;
+}
+</script>
+
+</body>
+</html>

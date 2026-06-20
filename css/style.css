@@ -1,0 +1,593 @@
+nav img{
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+.menu{
+    background-color: rgb(17, 17, 17);
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px;
+    margin: 0;
+}
+
+.menu a{
+    color: white;
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 30px;
+}
+
+.slider-container{
+    width: 100%;
+    max-width: 1300px;
+    margin: 40px auto;
+    position: relative;
+}
+
+.slide{
+    display: none;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 30px;
+}
+
+.slide.active{
+    display: flex;
+}
+
+.slide-img{
+    flex: 1;
+}
+
+.slide-img img{
+    width: 100%;
+    height: 450px;
+    object-fit: contain;
+}
+
+.slide-info{
+    flex: 1;
+    padding: 20px;
+}
+
+.slide-info h2{
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.slide-info p{
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.slider-dots{
+    text-align: center;
+    margin-top: 20px;
+}
+
+.dot{
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    margin: 0 5px;
+    background-color: #bbb;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.dot.active,
+.dot:hover{
+    background-color: #333;
+}
+
+.receta-card{
+    width: 95%;
+    max-width: 1200px;
+    margin: 15px auto;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 10px;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,.08);
+}
+
+.receta-card img{
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.contenido{
+    flex: 1;
+}
+
+.contenido h3{
+    margin: 0 0 8px;
+    font-size: 30px;
+}
+
+.ingredientes{
+    color: #666;
+    font-size: 18px;
+    line-height: 1.4;
+}
+
+.usuario,
+.autor{
+    color: #777;
+    font-size: 16px;
+}
+
+.guardar{
+    font-size: 28px;
+    cursor: pointer;
+}
+
+@media (max-width: 768px){
+    .menu{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .menu a{
+        font-size: 22px;
+    }
+
+    .slide{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .slide-img img{
+        height: 300px;
+    }
+
+    .slide-info h2{
+        font-size: 28px;
+    }
+
+    .slide-info p{
+        font-size: 16px;
+    }
+
+    .receta-card{
+        flex-direction: column;
+        text-align: center;
+        width: 95%;
+    }
+
+    .receta-card img{
+        width: 100%;
+        height: 220px;
+    }
+}
+
+.contacto-titulo{
+    background: #e8e2cf;
+    text-align: center;
+    padding: 30px 20px;
+    margin: 50px auto;
+    width: 95%;
+    max-width: 1200px;
+}
+
+.contacto-titulo .linea{
+    width: 80px;
+    height: 1px;
+    background: #555;
+    margin: 0 auto 10px;
+}
+
+.contacto-titulo h2{
+    font-size: 35px;
+    font-style: italic;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.contacto-titulo p{
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.contacto-info{
+    width: 95%;
+    max-width: 1200px;
+    margin: 50px auto;
+    display: flex;
+    justify-content: space-around;
+    gap: 60px;
+}
+
+.contacto-info .columna{
+    flex: 1;
+}
+
+.contacto-info .columna h3{
+    font-size: 32px;
+    font-style: italic;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.contacto-info .columna p{
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.contacto-info .columna a{
+    color: #008c6a;
+    text-decoration: none;
+}
+
+.contacto-info .columna a:hover{
+    text-decoration: underline;
+}
+
+@media (max-width: 768px){
+    .contacto-info{
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .contacto-titulo h2{
+        font-size: 28px;
+    }
+
+    .contacto-info .columna h3{
+        font-size: 26px;
+    }
+
+    .contacto-info .columna p{
+        font-size: 16px;
+    }
+}
+
+.iframe {
+    display: flex;
+    justify-content: center; 
+}
+.iframe2 {
+    display: flex;
+    justify-content: center; 
+}
+.texto12 p {
+    font-size: 10px;
+    font-family: 'Times New Roman', Times, serif;
+    color: #008c6a;
+}
+
+.custom-footer {
+  font-family: 'Arial', sans-serif;
+  width: 100%;
+}
+
+/* Contenedor de las características del footer */
+.footer-features {
+  background-color: #141414;   
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;   
+  padding: 40px 20px;
+  gap: 20px;
+}
+
+/* Cada bloque del footer */
+.feature-item {
+  flex: 1 1 200px;   
+  max-width: 220px;
+  text-align: center;
+  color: #ffffff;
+}
+
+/* Iconos más grandes */
+.feature-icon img {
+  height: 80px;   
+  margin-bottom: 15px;
+}
+
+/* Títulos */
+.feature-item h3 {
+  color: #dfb15b; 
+  font-size: 16px;   
+  font-weight: bold;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.feature-item p {
+  color: #cccccc;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+/* Barra inferior del footer */
+.footer-info-bar {
+  background-color: #141414;   
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 20px 40px;
+  gap: 20px;
+}
+
+.footer-contact {
+  color: #27a745; 
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.footer-contact p {
+  margin: 5px 0;
+  display: flex;
+  align-items: center;
+}
+
+.footer-contact .icon {
+  margin-right: 10px;
+}
+
+
+.footer-socials {
+  display: flex;
+  gap: 15px;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;   
+  height: 50px;
+  border-radius: 8px;
+  overflow: hidden; 
+}
+
+.social-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; 
+}
+
+
+.feature-icon img {
+  width: 100px;
+  height: 100px;
+
+}
+
+.qr1 img {
+  width: 200px;  
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+
+.footer-socials {
+  display: flex;
+  gap: 15px;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;  
+  height: 50px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.social-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; 
+}
+
+
+/* Modal de oferta */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-contenido {
+  background-color: #ffffff;
+  color: #dfb15b;
+  padding: 30px;
+  border-radius: 10px;
+  text-align: center;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  font-family: 'Times New Roman', Times, serif;
+  position: relative;
+}
+
+.modal-contenido h2 {
+  margin: 15px 0;
+  font-size: 28px;
+}
+
+.modal-contenido p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.modal-contenido button {
+  background-color: #dfb15b;
+  color: #232322;
+  border: none;
+  padding: 10px 20px;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.modal-contenido button:hover {
+  background-color: #cfa24f;
+}
+
+.cerrar {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 28px;
+  color: #dfb15b;
+  cursor: pointer;
+}
+
+
+.modal-img {
+  width: 100%;
+  max-width: 300px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+}
+
+/* CHATBOT WIDGET */
+#chat-widget {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 300px;
+  background: #232322;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+  overflow: hidden;
+  z-index: 1000;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+#chat-header {
+  background: #dfb15b;
+  color: #232322;
+  padding: 12px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+}
+
+#chat-body {
+  display: block;
+}
+
+#pantalla {
+  height: 220px;
+  overflow-y: auto;
+  padding: 12px;
+  border-bottom: 1px solid #444;
+  font-size: 14px;
+  background: #1a1a1a;
+}
+
+.bot {
+  color: #dfb15b;
+  background: #333;
+  padding: 8px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  width: fit-content;
+}
+
+.usuario {
+  color: #232322;
+  background: #dfb15b;
+  padding: 8px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  margin-left: auto;
+  width: fit-content;
+  text-align: right;
+}
+
+#controles {
+  padding: 10px;
+  background: #2a2a2a;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.boton {
+  background: #232322;
+  border: 1px solid #dfb15b;
+  color: #dfb15b;
+  padding: 6px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.boton:hover {
+  background: #dfb15b;
+  color: #232322;
+}
+.integrantes {
+  padding: 30px;
+  background-color: #232322;
+  color: #dfb15b;
+  text-align: center;
+}
+
+.integrantes h2 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.integrante {
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #dfb15b;
+  border-radius: 8px;
+  background-color: #1a1a1a;
+  max-width: 400px;
+}
+
+.integrante img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  border: 2px solid #dfb15b;
+}
+
+.integrante h3 {
+  margin: 0;
+  font-size: 20px;
+  color: #dfb15b;
+}
+
+.integrante p {
+  margin: 5px 0 0;
+  font-size: 16px;
+  color: #fff;
+}
